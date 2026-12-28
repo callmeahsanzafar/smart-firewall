@@ -1,0 +1,110 @@
+{
+  "true_positives": 4,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "true_negatives": 13,
+  "per_ip": [
+    {
+      "ip": "198.51.100.99",
+      "ground_truth": "port_scanner",
+      "suggested_action": "block",
+      "risk_score": 100
+    },
+    {
+      "ip": "203.0.113.77",
+      "ground_truth": "brute_forcer",
+      "suggested_action": "block",
+      "risk_score": 50
+    },
+    {
+      "ip": "198.51.100.200",
+      "ground_truth": "suspicious_country",
+      "suggested_action": "rate_limit",
+      "risk_score": 45
+    },
+    {
+      "ip": "203.0.113.201",
+      "ground_truth": "suspicious_country",
+      "suggested_action": "rate_limit",
+      "risk_score": 45
+    },
+    {
+      "ip": "192.168.10.11",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "192.168.10.12",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "192.168.10.13",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "192.168.10.14",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "192.168.10.15",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "192.168.10.16",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "192.168.10.17",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "192.168.10.18",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "192.168.10.19",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "192.168.10.20",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "198.51.100.23",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "203.0.113.10",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    },
+    {
+      "ip": "203.0.113.11",
+      "ground_truth": "normal",
+      "suggested_action": "allow",
+      "risk_score": 0
+    }
+  ]
+}

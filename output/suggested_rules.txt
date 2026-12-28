@@ -1,0 +1,18 @@
+# Suggested firewall rules - TEXT EXPORT ONLY
+# Generated from labelled SYNTHETIC data in an offline simulation.
+# This file was NOT applied. Review manually before any use.
+# iptables-style syntax shown for illustration only.
+
+# 198.51.100.99 -> block (score 100): contacted 180 distinct destination ports (port-scanning pattern; normal users here use <10); high failure ratio 100% over 180 connections; burst rate 29 connections/minute; very small mean payload (81.0 bytes) across 180 connections (probe-like)
+# iptables -A INPUT -s 198.51.100.99 -j DROP   # DROP
+
+# 203.0.113.77 -> block (score 50): 138 failed attempts, 100% to admin ports (SSH/RDP) -- brute-force pattern
+# iptables -A INPUT -s 203.0.113.77 -j DROP   # DROP
+
+# 198.51.100.200 -> rate_limit (score 45): high failure ratio 66% over 55 connections; rare/unidentified geo (XX, 3.9% of traffic) combined with 100% off-hours activity and admin-port use
+# iptables -A INPUT -s 198.51.100.200 -m limit --limit 10/min -j ACCEPT   # RATE-LIMIT (review manually), then DROP excess
+
+# 203.0.113.201 -> rate_limit (score 45): high failure ratio 69% over 55 connections; rare/unidentified geo (UNKNOWN, 3.9% of traffic) combined with 100% off-hours activity and admin-port use
+# iptables -A INPUT -s 203.0.113.201 -m limit --limit 10/min -j ACCEPT   # RATE-LIMIT (review manually), then DROP excess
+
+# 13 IPs suggested ALLOW (no rule needed).
